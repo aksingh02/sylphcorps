@@ -10,7 +10,7 @@ export const site = {
   legalName: "SylphCorps",
   tagline: "Guardians of Nature.",
   url: "https://sylphcorps.com",
-  email: "hello@sylphcorps.com",
+  email: "support@sylphcorps.com",
   description:
     "SylphCorps (Sylph Corps) is a dedicated force of guardians of nature — protecting and reviving the air, rivers, oceans, mountains, forests and wildlife, so the whole Earth is livable again for people and every living being.",
 } as const;

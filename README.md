@@ -20,6 +20,11 @@ honeypot field and a minimum fill time. It then hands the enquiry to the SylphCo
 (`POST {API_BASE_URL}/v1/contact`, the same endpoint the portfolio uses), which emails the inbox
 and sends the visitor an automatic reply. See `src/lib/backend.ts`.
 
+`POST /api/contact/tech` does the same for the SYLPHCORPS TECHNOLOGIES site. That site is a
+static export on GitHub Pages with no server of its own, so its form posts here; only the
+`https://tech.sylphcorps.com` origin is allowed (plus localhost in development). Its project types
+and budgets in `src/lib/tech-contact.ts` must match that repo's form.
+
 Settings are server-only and are read from the shared file `<home>/frontend-config/shared.env`
 (loaded by `load-shared-env.mjs`), or from the process environment:
 
